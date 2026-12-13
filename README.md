@@ -33,5 +33,5 @@
 ## Contact
 
 - Email: rahulmhaskar239@gmail.com
-- LinkedIn: [your LinkedIn link]
+- LinkedIn: https://www.linkedin.com/in/rahul-mhaskar/
 - Portfolio: https://rahulmhaskar95.github.io/
