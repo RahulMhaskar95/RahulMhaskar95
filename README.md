@@ -16,7 +16,7 @@
 
 | Project | What it is | Tech |
 | --- | --- | --- |
-| [Core Banking System](https://github.com/RahulMhaskar95/core-banking-system-java) | Console banking app with savings, current, salary and loan accounts, transfers, interest and an end-of-day report | Core Java, OOP |
+| [Core Banking System](https://github.com/RahulMhaskar95/core-banking-system) | Console banking app with savings, current, salary and loan accounts, transfers, interest and an end-of-day report | Core Java, OOP |
 | [Forex Journal](https://github.com/RahulMhaskar95/forex-Journal-website) | [One line on what it does and its real stack, after you check the repo] | [Stack] |
 | [Online Shopping Cart] | [Add the repo link once pushed] MVC e-commerce app with customer and admin roles | Servlets, JSP, JDBC, MySQL |
 
